@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quadratic Equation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Factoring Equations</a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Factoring Equations</a>
+        <a href="about.html">Tricks</a>
+        <a href="contact.html">Quadratic Equation</a>
+        <a href="problems.html">Problems</a>
+        <a href="applications.html">Applications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      <h1>Quadratic Equation</h1>
+      <p>Understand and solve quadratic equations using multiple methods. Quadratic equations appear in physics, engineering, economics, and countless real-world applications.</p>
+
+      <h2>Standard Form</h2>
+      <p>A quadratic equation is written as <strong>ax² + bx + c = 0</strong>, where a ≠ 0. The graph is a parabola, and the solutions (called roots or zeros) are where the parabola intersects the x-axis.</p>
+
+      <h2>The Discriminant</h2>
+      <p>The discriminant is the value <strong>Δ = b² - 4ac</strong>. Before solving, calculate the discriminant to understand what type of solutions to expect:</p>
+      <div class="discriminant-box">
+        <div class="disc-case">
+          <strong>If Δ > 0 (Positive):</strong><br>
+          Two distinct real solutions<br>
+          <em>The parabola crosses the x-axis at two different points. Solutions are irrational if Δ is not a perfect square.</em>
+        </div>
+        <div class="disc-case">
+          <strong>If Δ = 0 (Zero):</strong><br>
+          One repeated real solution (double root)<br>
+          <em>The parabola touches the x-axis at exactly one point (vertex). Solution: x = -b/(2a)</em>
+        </div>
+        <div class="disc-case">
+          <strong>If Δ < 0 (Negative):</strong><br>
+          Two complex conjugate solutions<br>
+          <em>The parabola does not touch the x-axis. Solutions involve imaginary numbers: a ± bi</em>
+        </div>
+      </div>
+
+      <h2>The Quadratic Formula</h2>
+      <p>For any quadratic ax² + bx + c = 0, the solutions are found using:</p>
+      <div class="formula-box">
+        <p>x = <span class="fraction"><span class="numerator">-b ± √(b² - 4ac)</span><span class="denominator">2a</span></span></p>
+      </div>
+      <p><strong>Note:</strong> This formula always works for any quadratic equation and is derived by completing the square.</p>
+
+      <h2>Methods to Solve</h2>
+      <ul>
+        <li><strong>Factoring:</strong> Factor and apply the Zero Product Property: if (p)(q) = 0, then p = 0 or q = 0. Best when the discriminant is a perfect square and factors are obvious.</li>
+        <li><strong>Quadratic Formula:</strong> Works for any quadratic equation. Most reliable and efficient method. Directly gives all solutions regardless of complexity.</li>
+        <li><strong>Completing the Square:</strong> Rewrite as (x - h)² = k to find the vertex form. Useful for understanding the parabola's vertex at (h, k) and for deriving the quadratic formula.</li>
+        <li><strong>Graphing:</strong> Plot the parabola and identify where it crosses the x-axis. Provides visual understanding of the equation's behavior and solution multiplicity.</li>
+      </ul>
+
+      <h2>Connections to Factoring</h2>
+      <p>Quadratic equations connect directly to factoring. If a quadratic can be factored as (ax + b)(cx + d) = 0, the solutions are x = -b/a and x = -d/c. Understanding factoring makes solving quadratics more intuitive.</p>
+    </section>
+    <p class="next-wrap"><a class="btn" href="problems.html">Next: Problems</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Factoring Equations — <a href="applications.html">Applications</a> • <a href="problems.html">Problems</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

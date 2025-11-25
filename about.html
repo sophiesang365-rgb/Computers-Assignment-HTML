@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tricks</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Factoring Equations</a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Factoring Equations</a>
+        <a href="about.html">Tricks</a>
+        <a href="contact.html">Quadratic Equation</a>
+        <a href="problems.html">Problems</a>
+        <a href="applications.html">Applications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="content">
+      <h1>Factoring Tricks & Techniques</h1>
+      <p class="lead">Master these key techniques to factor equations faster and more accurately. These methods are foundational for precalculus, calculus, and advanced algebra.</p>
+
+      <section class="trick-section">
+        <h2>Trick 1: Look for Common Factors</h2>
+        <p>Always check if all terms share a common factor first. This is called finding the <strong>Greatest Common Factor (GCF)</strong>. Factor it out to simplify the expression before proceeding with other methods. This step can significantly simplify complex polynomials.</p>
+        <div class="example-box">
+          <strong>Example:</strong> 6x² + 9x = 3x(2x + 3)<br>
+          <strong>Complex Example:</strong> 12x³y² + 18x²y + 24xy = 6xy(2x² y + 3x + 4)
+        </div>
+      </section>
+
+      <section class="trick-section">
+        <h2>Trick 2: The AC Method</h2>
+        <p>For trinomials <strong>ax² + bx + c</strong>, this systematic approach works by decomposing the middle term. It's particularly useful for non-monic trinomials where a ≠ 1.</p>
+        <ol>
+          <li>Multiply a × c</li>
+          <li>Find two factors of (a×c) that add to b</li>
+          <li>Rewrite the middle term using these factors</li>
+          <li>Factor by grouping in pairs</li>
+          <li>Extract the common binomial factor</li>
+        </ol>
+        <div class="example-box">
+          <strong>Example:</strong> 3x² + 8x + 4<br>
+          a×c = 12; factors of 12 that add to 8 are 2 and 6<br>
+          = 3x² + 2x + 6x + 4<br>
+          = x(3x + 2) + 2(3x + 2)<br>
+          = (x + 2)(3x + 2)<br><br>
+          <strong>Verification:</strong> (x + 2)(3x + 2) = 3x² + 2x + 6x + 4 = 3x² + 8x + 4 ✓
+        </div>
+      </section>
+
+      <section class="trick-section">
+        <h2>Trick 3: Recognize Patterns</h2>
+        <p>Knowing algebraic identities allows you to factor instantly. These patterns appear repeatedly in mathematics and recognizing them saves time:</p>
+        <div class="patterns-grid">
+          <div class="pattern">
+            <strong>Difference of Squares:</strong><br>
+            a² - b² = (a + b)(a - b)<br>
+            <em>Example: x² - 9 = (x + 3)(x - 3)</em><br>
+            <em>Complex: 16x⁴ - 1 = (4x² - 1)(4x² + 1)</em>
+          </div>
+          <div class="pattern">
+            <strong>Sum of Squares:</strong><br>
+            a² + b² (Irreducible over ℝ)<br>
+            <em>Example: x² + 4 (cannot factor in reals)</em><br>
+            <em>Over ℂ: (x + 2i)(x - 2i)</em>
+          </div>
+          <div class="pattern">
+            <strong>Perfect Square Trinomials:</strong><br>
+            a² + 2ab + b² = (a + b)²<br>
+            <em>Example: x² + 6x + 9 = (x + 3)²</em><br>
+            <em>Coefficients: 1, 6, 9 (1·9 = 9, √9 = 3, 2·3 = 6)</em>
+          </div>
+          <div class="pattern">
+            <strong>Perfect Square Trinomials (Negative):</strong><br>
+            a² - 2ab + b² = (a - b)²<br>
+            <em>Example: x² - 4x + 4 = (x - 2)²</em><br>
+            <em>Also: 9x² - 12xy + 4y² = (3x - 2y)²</em>
+          </div>
+          <div class="pattern">
+            <strong>Sum of Cubes:</strong><br>
+            a³ + b³ = (a + b)(a² - ab + b²)<br>
+            <em>Example: x³ + 8 = (x + 2)(x² - 2x + 4)</em><br>
+            <em>Note: Middle factor is a² - ab + b², not (a - b)²</em>
+          </div>
+          <div class="pattern">
+            <strong>Difference of Cubes:</strong><br>
+            a³ - b³ = (a - b)(a² + ab + b²)<br>
+            <em>Example: x³ - 27 = (x - 3)(x² + 3x + 9)</em><br>
+            <em>Note: Pattern is (a - b)(a² + ab + b²), opposite signs</em>
+          </div>
+        </div>
+      </section>
+
+      <section class="trick-section">
+        <h2>Trick 4: Practice and Verify</h2>
+        <p>Always expand your factored form to verify it equals the original expression. This prevents errors and reinforces understanding. Use the FOIL method (First, Outer, Inner, Last) for binomials or the distributive property for more complex expressions.</p>
+        <div class="example-box">
+          <strong>Check:</strong> If (x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6, then x² + 5x + 6 factors correctly.<br><br>
+          <strong>Advanced Check:</strong> (2x - 3)(x² + x + 1) = 2x³ + 2x² + 2x - 3x² - 3x - 3 = 2x³ - x² - x - 3
+        </div>
+      </section>
+
+      <section class="trick-section">
+        <h2>Bonus: Factoring by Grouping</h2>
+        <p>For polynomials with four or more terms, group terms into pairs and factor each pair. Then factor out the common binomial.</p>
+        <div class="example-box">
+          <strong>Example:</strong> xy + 2y + 3x + 6<br>
+          = y(x + 2) + 3(x + 2)<br>
+          = (x + 2)(y + 3)
+        </div>
+      </section>
+
+      <section class="when-all-else-fails">
+        <p><a href="contact.html" class="when-all-else-link">When all else fails →</a></p>
+      </section>
+      <p class="next-wrap"><a class="btn" href="contact.html">Next: Quadratic Equation</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Factoring Equations — <a href="contact.html">Quadratic Equation</a> • <a href="applications.html">Applications</a> • <a href="problems.html">Problems</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
